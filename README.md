@@ -78,6 +78,6 @@ Interactive filters include Month-Year, Category, City, and Order Status.
 
 ## Author
 
-Ajai A
+Ajai Arumugam
 
 **Project Focus:** Data Engineering | Data Analytics | Business Intelligence
