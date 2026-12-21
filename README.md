@@ -43,6 +43,39 @@ Created analytical tables for:
 - Category performance.
 - City-wise sales performance.
 
+## Dashboard Preview
+
+![E-Commerce Sales Analytics Dashboard](powerbi/dashboard_screenshot.png)
+
+### Key Performance Indicators
+
+| Metric | Result |
+|---|---:|
+| Total Revenue | ₹19,39,139 |
+| Total Orders | 195 |
+| Total Customers | 89 |
+| Total Units Sold | 1,211 |
+
+### Project Notebooks
+
+| Layer | Notebook |
+|---|---|
+| Bronze | [01_Read_Raw_Data](databricks/01_Read_Raw_Data.ipynb) |
+| Silver | [02_Silver_Data_Cleaning](databricks/02_Silver_Data_Cleaning.ipynb) |
+| Gold | [03_Gold_Layer_Analytics](databricks/03_Gold_Layer_Analytics.ipynb) |
+
+### Project Documentation
+
+- [Project Architecture](documentation/project_architecture.md)
+- [Power BI Dashboard](powerbi/Ecommerce_Sales_Analytics_Dashboard.pbix)
+
+### Business Insights
+
+- Electronics generated the highest category revenue.
+- Coimbatore was the highest-revenue city.
+- Bookshelf was the highest-revenue product.
+- November recorded the highest monthly revenue.
+
 ## Power BI Dashboard
 
 The interactive dashboard provides insights into:
